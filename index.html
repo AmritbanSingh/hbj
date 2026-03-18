@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Postcard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="heart-background" aria-hidden="true">
+    <div class="heart-frame" aria-hidden="true"></div>
+  </div>
+  <div class="content">
+    <section class="stage">
+    <div class="postcard" onclick="openCard()" role="button" tabindex="0" aria-label="Open postcard" onkeypress="if (event.key === 'Enter') openCard()">
+      <div class="card">
+        <!-- Front of postcard -->
+        <div class="card-front">
+          <div class="postcard-header">
+            <div class="postmark">✉️</div>
+            <div class="address">
+              <div class="line">To: Jeevesh sharma</div>
+              <div class="line">my love</div>
+              <div class="line">Thank you for being the best part of my life. Happy birthday, my love</div>
+            </div>
+          </div>
+          <h2>Tap to Open</h2>
+          <span class="hint">Click or press Enter</span>
+        </div>
+
+        <!-- Inside postcard -->
+        <div class="card-inside">
+          <div class="inside-header">
+            <h1>Happy Birthday, Jeevesh!</h1>
+          </div>
+          <div class="inside-body">
+            <img src="img.jpeg" class="birthday-photo" alt="Birthday photo" />
+            <p class="message">Happy Birthday, my love. You make my world brighter just by being in it. I’m so grateful for every moment, every laugh, and every memory we share. I hope this year brings you as much happiness as you bring into my life every day. I love you more than words can ever explain.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="timeline" aria-label="Story timeline">
+    <div class="timeline-header">
+      <h2>From Sanvi ❤️</h2>
+      <p class="timeline-subtitle">Our story</p>
+    </div>
+
+    <div class="timeline-items">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">July 2024</div>
+          <p><strong>New! Click to edit</strong> began in <strong>July 2024</strong>, when we met for the first time. At the beginning, we were simply talking about Radhika, and that small conversation slowly turned into many more. Day by day, we talked more and got to know each other better.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">January 2025</div>
+          <p>By <strong>January 2025</strong>, we had become best friends. We shared our thoughts, laughed together, and created memories that made our bond stronger.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">27 September 2025</div>
+          <p>Then came <strong>Dandiya Night</strong>. That night, I realized something special — I had started to see you differently. I got the idea that I wanted to date you, so I gathered the courage and texted you about it.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">Today</div>
+          <p>It has been almost <strong>six months</strong> now, and I have become so deeply attached to you. I cannot imagine my life without you. I hope we continue making memories together and spend the rest of our lives with each other.</p>
+          <p>And today, on your birthday, I just want to say how grateful I am to have you in my life. ❤️</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-photo-wrap">
+      <img src="image6.jpg" class="timeline-photo" alt="Us together" />
+      <p class="timeline-photo-caption">A memory captured in time.</p>
+    </div>
+  </section>
+
+  <section class="highlights" aria-label="Favorite moments">
+    <div class="highlights-header">
+      <h2>Favorite Moments</h2>
+      <p>Three things I’ll always remember.</p>
+    </div>
+
+    <div class="highlight-cards">
+      <article class="highlight-card">
+        <div class="highlight-icon">🕒</div>
+        <h3>Best Moment</h3>
+        <p>The time we talked for <strong>4 hours in a day</strong> — when the world paused and it was just you and me.</p>
+      </article>
+
+      <article class="highlight-card">
+        <div class="highlight-icon">🤗</div>
+        <h3>Best Time</h3>
+        <p>The hug and the kiss we had — that feeling of being safe and truly seen by you.</p>
+      </article>
+
+      <article class="highlight-card">
+        <div class="highlight-icon">💖</div>
+        <h3>Most Loved</h3>
+        <p>How you take care of me every day — your kindness is the softest place I’ve ever landed.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="Photo collage">
+    <div class="gallery-header">
+      <h2>Memories</h2>
+    </div>
+    <div class="gallery-grid">
+      <img src="image2.png" loading="lazy" class="gallery-photo" alt="Collage photo 1" />
+      <img src="image3.jpeg" loading="lazy" class="gallery-photo" alt="Collage photo 2" />
+      <img src="image4.jpeg" loading="lazy" class="gallery-photo" alt="Collage photo 3" />
+      <img src="image5.jpeg" loading="lazy" class="gallery-photo" alt="Collage photo 4" />
+      <img src="image1.png" loading="lazy" class="gallery-photo" alt="Collage photo 5" />
+      <img src="image7.jpg" loading="lazy" class="gallery-photo" alt="Collage photo 6" />
+      <img src="image8.jpg" loading="lazy" class="gallery-photo" alt="Collage photo 7" />
+      <img src="image9.jpg" loading="lazy" class="gallery-photo" alt="Collage photo 8" />
+      <img src="image10.jpg" loading="lazy" class="gallery-photo" alt="Collage photo 9" />
+      <img src="image11.png" loading="lazy" class="gallery-photo" alt="Collage photo 10" />
+    </div>
+  </section>
+
+  <section class="love-note" aria-label="Love message">
+    <div class="love-note-content">
+      <p>From the day you came into my life, everything started feeling more special.🤭 You make ordinary moments feel magical ✨️ and you always know how to make me smile. I’m so lucky to have someone as caring, kind, and amazing as you. No matter what happens, I’ll always be cheering for you and standing by your side. Thank you for being you and for making my life so much happier 😘. I love you so, so much and I hope this birthday is just as wonderful as you are. ❤️</p>
+    </div>
+  </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
